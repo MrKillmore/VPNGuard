@@ -7,7 +7,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>VpnGuard</RootNamespace>
     <AssemblyName>VpnGuard</AssemblyName>
-    <Version>1.0.0</Version>
+    <Version>0.1.0</Version>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
 
     <!-- Eine eigenständige EXE, keine installierte .NET-Runtime nötig -->
